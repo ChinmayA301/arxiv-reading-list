@@ -2,11 +2,11 @@
 
 Personal collection of ML/AI papers with implementation notes.
 
-## Latest Papers (2026-11-27)
+## Latest Papers (2026-12-04)
 
-1. [Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](https://arxiv.org/abs/2611.34942v1) - 2026-11-25
-2. [Tokenisation is not in APX](https://arxiv.org/abs/2611.34938v1) - 2026-11-25
-3. [DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses](https://arxiv.org/abs/2611.34936v1) - 2026-11-25
+1. [Learning to Learn Experiential Knowledge](https://arxiv.org/abs/2612.06319v1) - 2026-12-03
+2. [Sphere Encoders for One-Step Text-to-Image Generation](https://arxiv.org/abs/2612.06311v1) - 2026-12-03
+3. [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1) - 2026-12-03
 
 
 ## Organization
