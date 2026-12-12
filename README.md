@@ -2,11 +2,11 @@
 
 Personal collection of ML/AI papers with implementation notes.
 
-## Latest Papers (2026-12-04)
+## Latest Papers (2026-12-12)
 
-1. [Learning to Learn Experiential Knowledge](https://arxiv.org/abs/2612.06319v1) - 2026-12-03
-2. [Sphere Encoders for One-Step Text-to-Image Generation](https://arxiv.org/abs/2612.06311v1) - 2026-12-03
-3. [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1) - 2026-12-03
+1. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347v1) - 2026-12-10
+2. [SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344v1) - 2026-12-10
+3. [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342v1) - 2026-12-10
 
 
 ## Organization
